@@ -1,0 +1,47 @@
+@use "variables" as v;
+
+.main-galeria{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas: 
+    "b c d e"
+    "a a f f"
+    "a a f f"
+    ;
+    gap:10px;
+    .i1{
+    grid-area: a;
+    }
+    .i2{
+    grid-area: b;
+    }
+    .i3{
+    grid-area: c;
+    }
+    .i4{
+    grid-area: d;
+    }
+    .i5{
+    grid-area: e;
+    }
+    .i6{
+    grid-area: f;
+    }
+    .imgs{
+        height: 100%;
+        width: 100%;
+    }
+
+    @include v.mobile{
+        width:100%;
+        margin-top: 5vw;
+        grid-template-columns: repeat(1,1fr);
+        grid-template-areas: 
+        "a"
+        "b"
+        "c"
+        "d"
+        "e"
+        "f";
+    }
+}

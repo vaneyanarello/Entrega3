@@ -1,0 +1,38 @@
+    @use "variables" as v;
+
+    header{
+        background-color: v.$colPri;
+        color: v.$colSec;
+        position: sticky;
+        top: 0px;
+        padding: 15px;
+        z-index:10;
+        @include v.display(flex,row,space-between,center);
+        .logo-img{
+            width: 10vw;
+            height: auto;
+        }
+        .header-tit{
+            @include v.display(flex,column,center,center)
+        }
+        .navbar{
+            @include v.display(flex,row,space-between,center);
+            gap: 10px;
+        }
+
+        @include v.mobile{
+            @include v.display(flex,column,space-evenly,center);
+            width: 100%;
+            padding: 0;
+            .header-tit{
+                display: none;
+            }
+            .logo-img{
+                height: 15vh;
+                width: auto;
+            }
+            .navbar{
+                margin-bottom: 15px;
+            }
+        }
+    }   

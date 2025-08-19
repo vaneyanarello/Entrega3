@@ -1,0 +1,18 @@
+@keyframes whatsapp {
+    0%{
+        transform: translateX(0);
+    }
+    20%{
+        transform: translateX(10px);
+    }
+    40%{
+        transform: translateX(-10px);
+    }
+    60%{
+        transform: translateX(0);
+    }
+}
+
+%vibrar{
+    animation: whatsapp 2s infinite ease-in-out;
+}

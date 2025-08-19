@@ -1,0 +1,67 @@
+@use "variables" as v;
+
+.main-cont{
+    @include v.display(flex,row,center,center);
+    color: v.$colPri;
+    gap: 20px;
+    padding: 10px;
+    min-height:30vw;
+    .cont-form{
+    display:grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-areas: 
+    "na name name name name"
+    "ed edad edad edad edad"
+    "em email email email email"
+    "me mensaje mensaje mensaje mensaje"
+    ". mensaje mensaje mensaje mensaje"
+    ". mensaje mensaje mensaje mensaje"
+    ". ch ch ch ch"
+    ". enviar enviar reset reset";
+    gap:10px;
+    }
+    .na{
+        grid-area:na;
+    }
+    .name{
+        grid-area: name;
+    }
+    .ed{
+        grid-area: ed;
+    }
+    .edad{
+        grid-area: edad;
+    }
+    .em{
+        grid-area: em;
+    }
+    .email{
+        grid-area: email;
+    }
+    .me{
+        grid-area: me;
+    }
+    .mensaje{
+        grid-area: mensaje;
+    }
+    .ch{
+        grid-area: ch;
+    }
+    .check{
+        grid-area: check;
+    }
+    .enviar{
+        grid-area: enviar;
+        background-color: v.$colPri;
+        color: v.$colSec;
+    }
+    .reset{
+        grid-area: reset;
+        background-color: v.$colPri;
+        color: v.$colSec;
+    }
+    
+    @include v.mobile{
+        @include v.display(flex,column,center,center);
+    }
+}

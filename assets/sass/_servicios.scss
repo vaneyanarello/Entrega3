@@ -1,0 +1,42 @@
+@use "variables" as v;
+
+.serv-main{
+    padding: 55px;
+    .serv-tit{
+        color:#98c5b9;
+        font-size: 60px;
+        justify-self: center;
+        padding: 30px;
+    }
+    .accordion-body{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 0 10px 0 5px;
+    background-color: #daf5ee;
+    }
+    .accordion-button{
+    font-style:italic;
+    color:#98c5b9;
+    font-weight: 700;
+    border-bottom: 1px solid #dee2e6;
+    }
+    .accordion-button:not(.collapsed){
+    background-color: transparent;
+    }
+    .accordion-button:focus{
+    outline: none;
+    box-shadow: none;
+    }
+    .img-serv{
+    height:auto;
+    width: 20%;
+    }
+    @include v.mobile{
+        padding:0;
+        .serv-tit{
+            font-size: 27px;
+            font-weight: 700;
+        }
+    }
+}

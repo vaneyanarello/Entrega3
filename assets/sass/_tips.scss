@@ -1,0 +1,22 @@
+@use "variables" as v;
+
+.tip-main{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    // height: 30vw;
+    .tips-subt{
+    color:#98c5b9;
+    margin-bottom: 20px;
+    font-size: 3vw;
+    }
+    @include v.mobile{
+        display: flex;
+        flex-direction: column;
+        iframe{
+            max-width: 100%;
+            height: auto;
+        }
+        font-size: 5vw;
+    }
+}

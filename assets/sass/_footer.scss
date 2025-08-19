@@ -1,0 +1,46 @@
+@use "variables" as v;
+@use "animaciones" as an;
+
+footer{
+    background-color: v.$colPri;
+    color: v.$colSec;
+    font-weight: 500;
+    min-height: 5vw;
+    @include v.display(flex,row,space-between,center);
+    .redes{
+        height: auto;
+        width: 2vw;
+    }
+    .rrss{
+        width:10vw;
+        display: flex;
+        justify-content: center;
+        gap:10px;
+    }
+    .whatsapp{
+    position:fixed;
+    bottom: 25px;
+    right:25px;
+    height:auto;
+    width: 5vw;
+    @extend %vibrar;
+    }
+    @include v.mobile{
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: center;
+        .redes{
+        width:6vw;
+        height: auto;
+        }
+        .rrss{
+            width:100vw;
+        }
+        .whatsapp{
+            width:13vw;
+            height:auto;
+            bottom: 10px;
+            right: 10px;
+        }
+    }
+}

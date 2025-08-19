@@ -1,0 +1,48 @@
+$colPri: #98c5b9;
+$colSec: #ffffff;
+$font: Georgia;
+
+*{
+    font-family: $font;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@mixin display($disp,$dir,$just,$ali){
+    display: $disp;
+    flex-direction: $dir;
+    justify-content: $just;
+    align-items:$ali;
+}
+
+@mixin mobile {
+    @media(max-width: 430px){
+        @content
+    }
+}
+
+h1{
+    font-size: 5vw;
+}
+
+h2{
+    font-size: 2vw;
+    font-style: italic;
+}
+
+ul{
+    list-style: none;
+    font-weight: 600;
+    color: $colSec;
+    a{
+        text-decoration: none;
+    }
+    a:visited{
+        color: white;
+    }
+}
+
+main{
+    background-image: url(/assets/img/servicios-background.png)
+}

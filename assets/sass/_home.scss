@@ -1,0 +1,28 @@
+@use "variables" as v;
+
+
+
+.main_inicio{
+    @include v.display(flex,row,space-around,center);
+    gap: 10px;
+    padding: 1rem;
+    min-height: 30vw;
+    .main-image{
+        height:auto;
+        width: 40vw;
+        margin: 10px;
+    }
+    .ini-text{
+        font-style: italic;
+        text-align: justify;
+        padding: 20px;
+        line-height: 1.7;
+    }
+
+    @include v.mobile{
+        flex-direction: column;
+        .main-image{
+            width: 90vw;
+        }
+    }
+}
