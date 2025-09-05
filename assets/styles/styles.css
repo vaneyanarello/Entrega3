@@ -17,6 +17,7 @@ h2 {
 ul {
   list-style: none;
   font-weight: 600;
+  color: #ffffff;
 }
 ul a {
   text-decoration: none;
@@ -58,6 +59,9 @@ header .navbar {
   align-items: center;
   gap: 10px;
 }
+header .navbar li:hover {
+  text-shadow: 2px 2px 20px rgb(5, 72, 124);
+}
 @media (max-width: 430px) {
   header {
     display: flex;
@@ -76,6 +80,11 @@ header .navbar {
   }
   header .navbar {
     margin-bottom: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 80px;
+    row-gap: 15px;
   }
 }
 
@@ -208,6 +217,10 @@ footer .whatsapp {
     margin-top: 5vw;
     grid-template-columns: repeat(1, 1fr);
     grid-template-areas: "a" "b" "c" "d" "e" "f";
+    gap: 0px;
+  }
+  .main-galeria .imgs {
+    padding: 15px;
   }
 }
 
